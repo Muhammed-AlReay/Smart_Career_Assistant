@@ -1,0 +1,51 @@
+# =========================
+# Core Data Science
+# =========================
+numpy
+pandas
+matplotlib
+seaborn
+
+# =========================
+# NLP & Text Processing
+# =========================
+nltk
+regex
+
+# =========================
+# Machine Learning (Classic ML)
+# =========================
+scikit-learn
+
+# =========================
+# Deep Learning
+# =========================
+tensorflow
+
+# =========================
+# LLM + RAG Stack
+# =========================
+transformers
+accelerate
+bitsandbytes
+sentence-transformers
+
+# =========================
+# Vector Database
+# =========================
+faiss-cpu
+
+# =========================
+# PDF Processing
+# =========================
+pdfplumber
+
+# =========================
+# Utilities
+# =========================
+joblib
+
+# =========================
+# Web App (UI)
+# =========================
+streamlit
